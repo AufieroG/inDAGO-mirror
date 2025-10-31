@@ -1,3 +1,6 @@
+⚠️ Mirror Notice: This repository is a mirror of https://github.com/inDAGOverse/inDAGO. 
+All development, issues, and pull requests should be made in the source repository.
+
 # inDAGO
 ![favicon-96x96](https://github.com/user-attachments/assets/4d325017-c452-4e8d-95a7-12f1f7ccd6f7)
 
